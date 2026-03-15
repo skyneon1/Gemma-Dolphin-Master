@@ -1,0 +1,27 @@
+# Core ML libraries
+torch>=2.0.0
+torchvision
+torchaudio
+
+# Transformers and training
+transformers>=4.36.0
+datasets>=2.16.0
+accelerate>=0.25.0
+peft>=0.7.0
+trl>=0.7.0
+
+# Quantization and optimization
+bitsandbytes>=0.41.0
+
+# Utilities
+huggingface_hub>=0.19.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Monitoring (optional)
+tensorboard>=2.15.0
+wandb>=0.16.0
+
+# Additional dependencies
+scipy>=1.11.0
+safetensors>=0.4.0
